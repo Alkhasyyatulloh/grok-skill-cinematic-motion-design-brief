@@ -1,5 +1,9 @@
 # Cinematic Motion Design Brief Skill for Grok
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A cinematic motion design brief skill for Grok that briefs cinematic launch-film motion design: shots, easing, type, and sound cues.
 
 This cinematic motion design brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable cinematic motion design brief workflow instead of improvising each time.
